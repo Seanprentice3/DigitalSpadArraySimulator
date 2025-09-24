@@ -41,3 +41,4 @@ importFiles/*
 .idea/*
 *.xls
 *.root
+out/Debug
